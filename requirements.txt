@@ -7,3 +7,4 @@ plotly
 pydeck
 scikit-learn==1.7.2
 joblib==1.5.2
+pyarrow>=22.0.0
